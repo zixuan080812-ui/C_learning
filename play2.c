@@ -5,8 +5,9 @@
 int main()
 {
   int n;
-  if (scanf("%d", &n) != 1)
-    return 1;
+  // if (scanf("%d", &n) != 1)
+  // return 1;
+  n = rand() % 10000 + 1;
   if (n <= 0)
     return 1;
   srand((unsigned)time(NULL));
