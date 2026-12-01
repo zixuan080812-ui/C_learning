@@ -1,0 +1,6 @@
+# 编译出来的可执行文件，不进仓库
+*.exe
+*.o
+
+# VS Code 的本地缓存
+tempCodeRunnerFile.c
